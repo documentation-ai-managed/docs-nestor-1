@@ -1,0 +1,126 @@
+---
+title: Core Concepts in Nestor
+description: Understand the foundational elements of Nestor to build effective documentation workflows.
+---
+
+## Overview
+
+Nestor organizes your project documentation into structured spaces. You create hierarchies of pages, collaborate with teams, and manage versions seamlessly. Master these core concepts to streamline your workflows and maintain high-quality docs.
+
+<Columns cols={2}>
+  <Card title="Spaces" icon="layout" href="#documentation-spaces">
+    Group related docs into isolated spaces.
+  </Card>
+  <Card title="Hierarchy" icon="tree" href="#page-hierarchy">
+    Build nested page structures with intuitive linking.
+  </Card>
+  <Card title="Collaboration" icon="users" href="#collaboration">
+    Share and review content with your team.
+  </Card>
+  <Card title="Versions" icon="git-branch" href="#version-history">
+    Track changes and revert when needed.
+  </Card>
+</Columns>
+
+## Documentation Spaces
+
+Documentation spaces act as containers for your projects. You create a space for each major initiative, like "API Reference" or "User Guide". Each space maintains its own pages, settings, and permissions.
+
+<Callout kind="info">
+  Spaces isolate content, preventing cross-project clutter. Start by creating a space via the dashboard at `https://dashboard.nestor.app/spaces/new`.
+</Callout>
+
+Organize spaces with labels and descriptions. Assign team roles to control access.
+
+<Steps>
+  <Step title="Create a Space" icon="plus">
+    Navigate to the Spaces dashboard.
+
+    Click "New Space".
+
+    Enter a name like "Project Alpha Docs" and description.
+  </Step>
+  <Step title="Configure Settings" icon="settings">
+    Set visibility: public, private, or role-based.
+
+    Upload a custom icon for branding.
+  </Step>
+  <Step title="Add Pages" icon="file-plus">
+    Create your first page within the space.
+  </Step>
+</Steps>
+
+## Page Hierarchy and Linking Structures
+
+Pages form a tree-like hierarchy within spaces. You nest subpages for logical organization, like `/introduction` under a space root.
+
+```mermaid
+graph TD
+    A[Space Root] --> B[Introduction]
+    A --> C[Quickstart]
+    B --> D[Concepts]
+    B --> E[FAQ]
+    D --> F[Spaces]
+    D --> G[Hierarchy]
+```
+
+Link pages using relative paths: `[Concepts](./concepts)`. For cross-space links, use absolute paths like `/spaces/project-alpha/concepts`.
+
+<CodeGroup tabs="MDX,Markdown">
+  ```mdx
+  ## Nested Page
+
+  Visit the [child page](./subpage).
+
+  Or link externally: [API Docs](/spaces/api/reference).
+  ```
+  ```markdown
+  ## Nested Page
+
+  Visit the [child page](./subpage).
+
+  Or link externally: [API Docs](/spaces/api/reference).
+  ```
+</CodeGroup>
+
+## Collaboration and Sharing Mechanisms
+
+Invite teammates to collaborate in real-time. Use comments, @mentions, and approvals.
+
+<Tabs>
+  <Tab title="Team Access" icon="users">
+    Assign roles: Viewer, Editor, Admin.
+
+    Share space links: `https://docs.nestor.app/spaces/project-alpha`.
+  </Tab>
+  <Tab title="Public Sharing" icon="globe">
+    Publish spaces publicly or embed pages.
+
+    Generate shareable previews without logins.
+  </Tab>
+  <Tab title="Review Workflow" icon="eye">
+    Request reviews on drafts.
+
+    Track changes with inline suggestions.
+  </Tab>
+</Tabs>
+
+## Version History and Content Management
+
+Nestor autosaves every change and maintains full version history. You revert to any point or compare diffs.
+
+<Expandable title="Advanced Version Controls" default-open="false">
+  Branch pages for experiments without risking main content.
+
+  Merge changes with conflict resolution.
+
+  Export history as ZIP for backups.
+</Expandable>
+
+View history via the page menu. Restore with one click.
+
+<Callout kind="tip">
+  Enable versioning on all spaces to protect against accidental deletes. Use it daily to audit changes.
+</Callout>
+
+These concepts form Nestor's foundation. Apply them to scale your documentation from simple notes to enterprise wikis.

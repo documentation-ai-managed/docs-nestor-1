@@ -1,0 +1,103 @@
+---
+title: Getting Started with Nestor
+description: Set up your Nestor account and create your first documentation space in just a few minutes.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have the following:
+
+<Callout kind="info">
+
+- A modern web browser like Chrome, Firefox, or Safari
+- An email address for account verification
+- A GitHub account (optional, for advanced integrations)
+
+</Callout>
+
+Nestor works entirely in your browser, so no downloads or installations are required.
+
+## Sign Up and Create Your First Space
+
+Follow these steps to create your Nestor account and set up your initial documentation space.
+
+<Steps>
+  <Step title="Visit Nestor Dashboard" icon="globe">
+    Open your browser and navigate to `https://nestor.app`. Click the **Sign Up** button in the top right corner.
+  </Step>
+  <Step title="Create Account" icon="user-plus">
+    Enter your email address and create a password. Alternatively, sign up using GitHub for faster access.
+    
+    Verify your email by clicking the link sent to your inbox.
+  </Step>
+  <Step title="Create Documentation Space" icon="folder-plus">
+    Once logged in, click **New Space**. Name it `My Project Docs` and select a color scheme (try the brand blue `#3B82F6`).
+    
+    Choose **Public** visibility for now, or **Private** for team-only access.
+  </Step>
+</Steps>
+
+Your space is now ready. Nestor automatically creates a welcome document.
+
+## Add and Edit Your First Document
+
+Navigate to your new space. You'll see the default `introduction.mdx` file.
+
+<Tabs>
+  <Tab title="Visual Editor" icon="edit-3">
+    Click **Edit** to open the visual editor. Add headings, lists, and images using the toolbar.
+    
+    Preview changes in real-time by clicking the **Preview** tab.
+  </Tab>
+  <Tab title="MDX Source" icon="code">
+    Switch to the source view for full control. Here's a simple MDX example to get started:
+    
+````mdx
+## Welcome to My Project
+
+This is your first document in Nestor.
+
+- **Feature 1**: Real-time collaboration
+- **Feature 2**: MDX support
+- **Feature 3**: Custom themes
+
+<Image src="https://nestor.app/demo-screenshot.png" alt="Nestor editor preview" width="800" height="400" />
+````
+  </Tab>
+</Tabs>
+
+Save your changes with `Ctrl+S` (`Cmd+S` on macOS). Nestor auto-publishes updates.
+
+<Callout kind="tip">
+  Use `Ctrl+Z` to undo changes. Preview mode shows exactly how readers see your docs.
+</Callout>
+
+## Basic Navigation
+
+- **Sidebar**: Access spaces, documents, and settings
+- **Search**: `Ctrl+K` to find content quickly
+- **Versions**: View edit history via the **History** button
+- **Share**: Generate links with **Share** for public access
+
+## Next Steps
+
+Explore more features to enhance your documentation.
+
+<Columns cols={2}>
+  <Card title="Customize Themes" icon="palette" href="/configuration">
+    Apply custom colors and layouts to match your brand.
+  </Card>
+  <Card title="Team Collaboration" icon="users" href="/authentication">
+    Invite team members and manage permissions.
+  </Card>
+  <Card title="Advanced MDX" icon="code" href="/introduction">
+    Learn powerful components like Steps and Tabs.
+  </Card>
+  <Card title="Version History" icon="git-branch" href="/changelog">
+    Track changes and roll back if needed.
+  </Card>
+</Columns>
+
+<Callout kind="success">
+  Congratulations! You've set up Nestor and created your first docs. Dive into [configuration](/configuration) next.
+</Callout>

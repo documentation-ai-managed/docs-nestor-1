@@ -1,0 +1,122 @@
+---
+title: Changelog
+description: Track the latest updates, features, and improvements in Nestor.
+---
+
+## Recent Updates
+
+Stay informed about Nestor's evolution. Check this page regularly for new releases, or subscribe to notifications via GitHub.
+
+<Callout kind="info">
+  Follow [@nestor-docs](https://github.com/example/nestor) on GitHub for instant release alerts and release notes.
+</Callout>
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+## New Features
+
+- Added real-time collaboration editing for documentation pages
+- Introduced version history with diff viewer for tracking changes
+
+## Improvements
+
+- Enhanced search with fuzzy matching and page previews
+- Optimized page load times by `>30%` through lazy loading
+
+## Bug Fixes
+
+- Fixed markdown rendering issues with nested lists
+- Resolved export failures for large documentation spaces
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+## New Features
+
+- Integrated custom themes with brand color support (default: `#3B82F6`)
+- Added export to PDF and Markdown bundles
+
+## Bug Fixes
+
+- Patched authentication token refresh loops
+- Corrected sidebar navigation collapse on mobile devices
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["breaking", "feature"]}>
+## Breaking Changes
+
+- Removed legacy YAML frontmatter validation; now uses strict MDX parsing
+- Updated API endpoints from `/v0/` to `/v1/`
+
+## New Features
+
+- Core documentation workspace with page organization
+- Full MDX component support for rich pages
+- User management and project spaces
+
+## Migration Notes
+
+Update your integrations to use the new API base URL: `https://api.example.com/v1`.
+</Update>
+
+## Migration Guide
+
+If you encounter breaking changes from v1.0.0, follow these steps to update your setup.
+
+<Steps>
+  <Step title="Update Dependencies" icon="package">
+    Refresh your Nestor client library.
+
+    <CodeGroup tabs="npm,yarn">
+    ````bash
+npm install @nestor/docs@latest
+````
+    ````bash
+yarn add @nestor/docs@latest
+````
+    </CodeGroup>
+  </Step>
+
+  <Step title="Adjust API Calls" icon="settings">
+    Replace old endpoints.
+
+    <CodeGroup tabs="JavaScript,Python">
+    ````javascript
+// Old
+const response = await fetch('https://api.example.com/v0/docs');
+
+// New
+const response = await fetch('https://api.example.com/v1/docs');
+````
+    ````python
+# Old
+response = requests.get('https://api.example.com/v0/docs')
+
+# New
+response = requests.get('https://api.example.com/v1/docs')
+````
+    </CodeGroup>
+  </Step>
+
+  <Step title="Test Your Space" icon="check-circle">
+    Verify your documentation space renders correctly.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  For custom components affected by MDX parsing changes, wrap special characters like `{variable}` or `<100ms` in backticks.
+</Callout>
+
+## Resources
+
+<Columns cols={3}>
+  <Card title="GitHub Releases" icon="github" href="https://github.com/example/nestor/releases" target="_blank">
+    Full release notes and assets.
+  </Card>
+
+  <Card title="API Reference" icon="code" href="/authentication">
+    Updated endpoints and auth details.
+  </Card>
+
+  <Card title="Community Forum" icon="users" href="https://forum.example.com/nestor" target="_blank">
+    Discuss changes and share feedback.
+  </Card>
+</Columns>
